@@ -1,4 +1,4 @@
 ### Configuration:
 
 * [Messages](messages)  
-* [Message JSON] (message json)
+* [Message JSON](message json)
