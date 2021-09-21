@@ -6,4 +6,7 @@
 * [What are tickets](tickets)  
 * [How to Make a Ticket Panel](create-panel)  
 
+### Leveling System:
+* [How it works](leveling)
+
 
